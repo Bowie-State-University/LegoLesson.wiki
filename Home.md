@@ -1,4 +1,4 @@
-Course Schedule
+## Course Schedule
 ***
 
 **Lesson 1: Lego Mindstorms EV3 Robotics Lesson 1 - Sorting out the kit**
