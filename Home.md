@@ -1,3 +1,7 @@
 ## Course Schedule
-**Lesson 1: Lego Mindstorms EV3 Robotics Lesson 1 - Sorting out the kit**
-* Please watch the video [Lego Mindstorms EV3 Robotics Lesson 1 - Sorting out the kit](https://www.youtube.com/watch?v=9NJZ-bpEH50)
+**Lesson 1: Lego Mindstorms EV3 Robotics Lesson 1 - Introduction**
+* Please watch the video for [Sorting out the kit](https://www.youtube.com/watch?v=9NJZ-bpEH50)
+* Please watch the video for [Make your First Lego Mindstorms EV3 Robot - GenBot](https://www.youtube.com/watch?v=HsLqiShzP0k)
+
+**Lesson 2: Lego Mindstorms EV3 Robotics Lesson 2 - Getting the LEGO software**
+Getting the LEGO software
