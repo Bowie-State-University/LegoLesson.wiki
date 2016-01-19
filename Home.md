@@ -5,7 +5,7 @@
 
 **Lesson 2: Lego Mindstorms EV3 Robotics Lesson 2 - Getting the LEGO software**
 * [Getting the LEGO software] (https://education.lego.com/en-us/educationdownloads/downloads?domainredir=legoeducation.com)
-* Moving straight 
+* Moving straight [PPT](http://ev3lessons.com/translations/en-us/beginner/MovingStraight.pptx) [Worksheet](http://ev3lessons.com/translations/en-us/beginner/MovingStraight.docx)
 
 
 ***
