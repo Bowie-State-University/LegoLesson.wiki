@@ -4,4 +4,12 @@
 * Please watch the video for [Make your First Lego Mindstorms EV3 Robot - GenBot](https://www.youtube.com/watch?v=HsLqiShzP0k)
 
 **Lesson 2: Lego Mindstorms EV3 Robotics Lesson 2 - Getting the LEGO software**
-* [Getting the LEGO software] (https://education.lego.com/en-us/educationdownloads/downloads?domainredir=legoeducation.com) 
+* [Getting the LEGO software] (https://education.lego.com/en-us/educationdownloads/downloads?domainredir=legoeducation.com)
+* Moving straight 
+
+
+
+
+
+Reference
+http://ev3lessons.com/lessons.html
