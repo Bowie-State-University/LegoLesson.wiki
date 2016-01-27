@@ -11,7 +11,7 @@
 
 
 **Lesson 2: Lego Mindstorms EV3 Robotics Lesson 3 - Loop**
-*[Please watch the video for Loops](https://www.youtube.com/watch?v=aNro_0R4854)
+* [Please watch the video for Loops](https://www.youtube.com/watch?v=aNro_0R4854)
 ***
 
 
