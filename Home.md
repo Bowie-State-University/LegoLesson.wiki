@@ -10,6 +10,8 @@
 * Moving straight [Worksheet](http://ev3lessons.com/translations/en-us/beginner/MovingStraight.docx)
 
 
+**Lesson 2: Lego Mindstorms EV3 Robotics Lesson 3 - Loop**
+[Loops](https://www.youtube.com/watch?v=aNro_0R4854)
 ***
 
 
