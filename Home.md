@@ -11,6 +11,7 @@
 * Moving straight [Worksheet](http://ev3lessons.com/translations/en-us/beginner/MovingStraight.docx)
 
 **Lesson 3: Turning**
+* [Portview](http://ev3lessons.com/translations/en-us/beginner/PortView.pptx)
 * [Video](https://www.youtube.com/watch?v=Man7RVaRGps)
 * [PPT](http://ev3lessons.com/translations/en-us/beginner/Turning.pptx)
 * [Worksheet](http://ev3lessons.com/translations/en-us/beginner/Turning.docx)
