@@ -12,8 +12,9 @@
 
 **Lesson 3: Turning**
 * [Introduction to Portview](http://ev3lessons.com/translations/en-us/beginner/PortView.pptx)
+* [Angles?] (http://www.somerset.k12.ky.us/userfiles/85/Classes/5686/Angles.ppt)
 * [Video](https://www.youtube.com/watch?v=Man7RVaRGps)
-* [PPT](http://ev3lessons.com/translations/en-us/beginner/Turning.pptx)
+* [Turning PPT](http://ev3lessons.com/translations/en-us/beginner/Turning.pptx)
 * [Worksheet](http://ev3lessons.com/translations/en-us/beginner/Turning.docx)
 
 **Lesson 4: Loop**
