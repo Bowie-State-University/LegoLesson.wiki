@@ -12,12 +12,15 @@
 
 **Lesson 3: Turning**
 * [Introduction to Portview](http://ev3lessons.com/translations/en-us/beginner/PortView.pptx)
-* [Angles?] (http://www.somerset.k12.ky.us/userfiles/85/Classes/5686/Angles.ppt)
 * [Video](https://www.youtube.com/watch?v=Man7RVaRGps)
 * [Turning PPT](http://ev3lessons.com/translations/en-us/beginner/Turning.pptx)
 * [Worksheet](http://ev3lessons.com/translations/en-us/beginner/Turning.docx)
 
-**Lesson 4: Loop**
+**Lesson 4: Angles and Circumference**
+* [Circumference](http://www.greenfaulds.n-lanark.sch.uk/Greenfaulds%20Department/mathematics/Int%201%20Unit%201/Circumference.ppt)
+* [Angles?] (http://www.somerset.k12.ky.us/userfiles/85/Classes/5686/Angles.ppt)
+
+**Lesson 5: Loop**
 * [video](https://www.youtube.com/watch?v=aNro_0R4854)
 
 
