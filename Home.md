@@ -20,7 +20,10 @@
 * [Angles] (http://www.somerset.k12.ky.us/userfiles/85/Classes/5686/Angles.ppt)
 * [Circumference](http://www.greenfaulds.n-lanark.sch.uk/Greenfaulds%20Department/mathematics/Int%201%20Unit%201/Circumference.ppt)
 
-**Lesson 5: Loop**
+**Lesson 5: Touch sensor
+* [PPT] (http://ev3lessons.com/translations/en-us/beginner/Touch.pptx)
+
+**Lesson 6:Loop**
 * [PPT](http://ev3lessons.com/translations/en-us/beginner/Loops.pptx)
 * [video](https://www.youtube.com/watch?v=aNro_0R4854)
 
