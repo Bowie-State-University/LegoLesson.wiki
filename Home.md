@@ -21,6 +21,7 @@
 * [Circumference](http://www.greenfaulds.n-lanark.sch.uk/Greenfaulds%20Department/mathematics/Int%201%20Unit%201/Circumference.ppt)
 
 **Lesson 5: Loop**
+* [PPT](http://ev3lessons.com/translations/en-us/beginner/Loops.pptx)
 * [video](https://www.youtube.com/watch?v=aNro_0R4854)
 
 
