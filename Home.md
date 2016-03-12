@@ -29,6 +29,7 @@
 
 **Displaying Text and Graphics**
 * [PPT](http://ev3lessons.com/translations/en-us/beginner/Display.pptx)
+* [Video]https://www.youtube.com/watch?v=0o0eRnDQOg4
 
 ***
 
