@@ -36,6 +36,7 @@
 
 **Lesson 9:Introduction to Color Sensor**
 * [PPT1: Introduction](http://ev3lessons.com/translations/en-us/beginner/Color.pptx)
+* [Video tutorial] (https://www.youtube.com/watch?v=33LIXpEI5E0)
 * [PPT2: Basic Line Follower](http://ev3lessons.com/translations/en-us/beginner/BasicLineFollower.pptx)
 
 
