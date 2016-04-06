@@ -39,6 +39,10 @@
 * [Video tutorial] (https://www.youtube.com/watch?v=33LIXpEI5E0)
 * [PPT2: Basic Line Follower](http://ev3lessons.com/translations/en-us/beginner/BasicLineFollower.pptx)
 
+**Lesson 10: Ultrasonic Sensor**
+* [Build Driod Bot](http://ev3lessons.com/robots/DroidJR.pdf)
+* [PPT](http://ev3lessons.com/translations/en-us/beginner/Ultrasonic.pptx)
+
 
 ***
 
