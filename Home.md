@@ -43,7 +43,7 @@
 * [Build Driod Bot](http://ev3lessons.com/robots/DroidJR.pdf)
 * [Move and Stop Video](https://www.youtube.com/watch?v=OYGykxZUsu4)
 * [PPT](http://ev3lessons.com/translations/en-us/beginner/Ultrasonic.pptx)
-* [Follow a wall](http://ev3lessons.com/lessons.html#)
+* [Follow a wall](http://ev3lessons.com/translations/en-us/intermediate/UltrasonicWallFollow.pptx)
 
 
 ***
