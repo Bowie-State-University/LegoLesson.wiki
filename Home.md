@@ -1,6 +1,6 @@
 ## Lego Mindstorms EV3 Robotics - Course Schedule
 **Lesson 1: Introduction**
-* [DEMO](https://www.youtube.com/watch?v=3tguWcKTXQI)
+* [DEMO](https://www.youtube.com/watch?v=3tguWcKTXQI) 
 * Please watch the video for [Sorting out the kit](https://www.youtube.com/watch?v=9NJZ-bpEH50)
 * Please watch the video for [Make your First Lego Mindstorms EV3 Robot - GenBot](https://www.youtube.com/watch?v=60U4DfwhELs)
 * [Getting the LEGO software] (https://education.lego.com/en-us/educationdownloads/downloads?domainredir=legoeducation.com)
@@ -45,8 +45,11 @@
 * [PPT](http://ev3lessons.com/translations/en-us/beginner/Ultrasonic.pptx)
 * [Follow a wall](http://ev3lessons.com/translations/en-us/intermediate/UltrasonicWallFollow.pptx)
 
+**Lesson 11 Educator robot with attachment
+* [Pdf](http://robotsquare.com/wp-content/uploads/2013/10/45544_educator.pdf)
 
 ***
 
 Reference
 http://ev3lessons.com/lessons.html
+http://robotsquare.com/2013/10/01/education-ev3-45544-instruction/
