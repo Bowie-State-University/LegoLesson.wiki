@@ -45,7 +45,7 @@
 * [PPT](http://ev3lessons.com/translations/en-us/beginner/Ultrasonic.pptx)
 * [Follow a wall](http://ev3lessons.com/translations/en-us/intermediate/UltrasonicWallFollow.pptx)
 
-**Lesson 11 Educator robot with attachment
+**Lesson 11 Educator robot with attachment**
 * [Pdf](http://robotsquare.com/wp-content/uploads/2013/10/45544_educator.pdf)
 
 ***
