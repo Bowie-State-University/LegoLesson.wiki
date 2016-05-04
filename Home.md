@@ -52,6 +52,10 @@
 * [Pdf](http://robotsquare.com/wp-content/uploads/2013/10/45544_educator.pdf)
 * [Moving object](http://ev3lessons.com/translations/en-us/beginner/MoveObject.pdf)
 
+
+**Final Challenges**
+* [pdf](http://ev3lessons.com/translations/en-us/beginner/FinalChallenge.pdf)
+
 ***
 
 Reference
