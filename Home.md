@@ -4,10 +4,7 @@
 * [Basic](http://ev3lessons.com/translations/en-us/beginner/Display.pdf)
 * [We cover today](http://ev3lessons.com/translations/en-us/intermediate/BrickButtons.pdf)
 
-
-
-
-
+## Lego Mindstorms EV3 Robotics - Course Schedule -Beginning Lesson
 **Lesson 1: Introduction**
 * [DEMO](https://www.youtube.com/watch?v=3tguWcKTXQI) 
 * Please watch the video for [Sorting out the kit](https://www.youtube.com/watch?v=9NJZ-bpEH50)
