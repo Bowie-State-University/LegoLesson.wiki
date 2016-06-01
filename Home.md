@@ -1,5 +1,9 @@
 ## Lego Mindstorms EV3 Robotics - Course Schedule -Intermediate Lesson (http://ev3lessons.com/)
 
+**Lesson 2: Data Wires**
+* [Review Display Mode](http://ev3lessons.com/translations/en-us/beginner/Display.pdf)
+* [DataWires](http://ev3lessons.com/translations/en-us/intermediate/DataWires.pdf)
+
 **Lesson 1: BrickButtons**
 * [Basic](http://ev3lessons.com/translations/en-us/beginner/Display.pdf)
 * [We cover today](http://ev3lessons.com/translations/en-us/intermediate/BrickButtons.pdf)
