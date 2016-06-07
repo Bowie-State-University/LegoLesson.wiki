@@ -1,5 +1,8 @@
 ## Lego Mindstorms EV3 Robotics - Course Schedule -Intermediate Lesson (http://ev3lessons.com/)
 
+**Lesson 3: build your own robot**
+* [build your own robot] (http://www.lego.com/en-us/mindstorms/build-a-robot)
+
 **Lesson 2: Data Wires**
 * [Review Display Mode](http://ev3lessons.com/translations/en-us/beginner/Display.pdf)
 * [DataWires](http://ev3lessons.com/translations/en-us/intermediate/DataWires.pdf)
@@ -10,7 +13,7 @@
 
 
 
-## Lego Mindstorms EV3 Robotics - Course Schedule -Beginnng Lesson
+## Lego Mindstorms EV3 Robotics - Course Schedule -Beginning Lesson
 
 **Lesson 1: Introduction**
 * [DEMO](https://www.youtube.com/watch?v=3tguWcKTXQI) 
