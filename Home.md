@@ -1,6 +1,6 @@
 ## Lego Digital Designer Tutorial
 
-** Lego Digital Designer (LLD)**
+**Lego Digital Designer (LLD)**
 * [Introduction](https://www.youtube.com/watch?v=F0bunR-iBHU)
 
 
