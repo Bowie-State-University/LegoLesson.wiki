@@ -1,7 +1,10 @@
 ## Lego Digital Designer Tutorial
 
+**Why Virtual Robotics)**
+* [Introduction 2](https://www.youtube.com/watch?v=k78UxFOobRU)
+
 **Lego Digital Designer (LLD)**
-* [Introduction](https://www.youtube.com/watch?v=F0bunR-iBHU)
+* [Introduction 1](https://www.youtube.com/watch?v=F0bunR-iBHU)
 
 
 ## Lego Mindstorms EV3 Robotics - Course Schedule -Intermediate Lesson (http://ev3lessons.com/)
