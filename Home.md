@@ -1,6 +1,6 @@
 ## Lego Digital Designer Tutorial
 
-**Why Virtual Robotics)**
+**Why Virtual Robotics**
 * [Introduction 2](https://www.youtube.com/watch?v=k78UxFOobRU)
 
 **Lego Digital Designer (LLD)**
