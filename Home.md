@@ -1,5 +1,8 @@
 ## Lego Digital Designer Tutorial
 
+**Building a virtual MINDSTORMS robot (practice)**
+* [Youtube](http://ev3lessons.com/robots/discovery.pdf)
+
 **Building a virtual MINDSTORMS robot**
 * [Youtube](https://www.youtube.com/watch?v=-IaTwfQXmY0)
 * [Link for Robot](http://robots2doss.org/2013/10/5-minute-bot-for-the-ev3-kit/)
