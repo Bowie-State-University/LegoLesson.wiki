@@ -2,6 +2,7 @@
 
 **Building a virtual MINDSTORMS robot (practice)**
 * [Link](http://ev3lessons.com/robots/discovery.pdf)
+* [LEGO® Digital Designer® (.lxf) CAD](http://ev3lessons.com/robots/discovery.lxf)
 
 **Building a virtual MINDSTORMS robot**
 * [Youtube](https://www.youtube.com/watch?v=-IaTwfQXmY0)
