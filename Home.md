@@ -1,5 +1,8 @@
 ## Lego Digital Designer Tutorial
 
+** Brick buttons as sensors
+* [Link](http://ev3lessons.com/translations/en-us/intermediate/BrickButtons.pdf)
+
 **Building a virtual MINDSTORMS robot (practice)**
 * [Link](http://ev3lessons.com/robots/discovery.pdf)
 * [LEGO® Digital Designer® (.lxf) CAD](http://ev3lessons.com/robots/discovery.lxf)
