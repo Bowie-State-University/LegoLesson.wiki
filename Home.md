@@ -1,4 +1,6 @@
 ## Lego Digital Designer Tutorial
+**Data Wires**
+* [Link](http://ev3lessons.com/translations/en-us/intermediate/DataWires.pdf)
 
 **Brick buttons as sensors**
 * [Link](http://ev3lessons.com/translations/en-us/intermediate/BrickButtons.pdf)
