@@ -7,8 +7,8 @@
 ## Lego Python Tutorial
 Upload a file from Mac to Ev3dev
 
-1. Assume you have installed Pycharm in Mac. Pycharm creates a folder PycharProject
-2. Assume you have created a file using Pycharm, hello.py under the folder /ev3_Project. 
+1. Install Pycharm in Mac. Pycharm creates a folder PycharProject
+2. Create a file using Pycharm, hello.py under the folder /ev3_Project. 
 3. Copy the hello.py to ev3dev using the command: scp PycharmProjects/ev3_Project/hello.py robot@ev3dev.local:hello.py. The password is maker
 4. ssh robot@ev3dev.local   //ssh to ev3dev
 5. type command: ls -ls //you will see the file hello.py
