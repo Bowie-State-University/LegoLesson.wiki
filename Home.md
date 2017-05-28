@@ -1,3 +1,7 @@
+## Lego Online Tutorial
+* [Lego Mindstorms EV3 Robotics Lesson 13 - Randomness](https://www.youtube.com/watch?v=xUdaAvPQEFY&index=13&list=PLzr5fRV1AGV8UIx66V7IYhbQPNkYrJnj7)
+
+
 ## Lego Digital Designer Tutorial
 **Data Wires**
 * [Link](http://ev3lessons.com/translations/en-us/intermediate/DataWires.pdf)
