@@ -1,6 +1,26 @@
 ## Lego Online Tutorial
 * [Lego Mindstorms EV3 Robotics Lesson 13 - Randomness](https://www.youtube.com/watch?v=xUdaAvPQEFY&index=13&list=PLzr5fRV1AGV8UIx66V7IYhbQPNkYrJnj7)
 
+* [Lego Mindstorms EV3 Robotics Lesson 14 - Variables, Loop interrupt, Multiple starts](https://www.youtube.com/watch?v=bTmARm1jdV4&list=PLzr5fRV1AGV8UIx66V7IYhbQPNkYrJnj7&index=14)
+
+
+## Lego Python Tutorial
+Upload a file from Mac to Ev3dev
+
+1. Assume you have installed Pycharm in Mac. Pycharm creates a folder PycharProject
+2. Assume you have created a file using Pycharm, hello.py under the folder /ev3_Project. 
+3. Copy the hello.py to ev3dev using the command: scp PycharmProjects/ev3_Project/hello.py robot@ev3dev.local:hello.py. The password is maker
+4. ssh robot@ev3dev.local   //ssh to ev3dev
+5. type command: ls -ls //you will see the file hello.py
+6. chmod +x hello.py //change the file to executable
+7. python3 hello.py //run the file.
+
+
+
+
+
+
+
 
 ## Lego Digital Designer Tutorial
 **Data Wires**
