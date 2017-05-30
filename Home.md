@@ -15,7 +15,7 @@ Upload a file from Mac to Ev3dev
 6. chmod +x hello.py //change the file to executable
 7. python3 hello.py //run the file.
 
-
+Alternatively, you can use https://cyberduck.io/ to map (SFPT, SSH via FPT) the folder to Ev3Dev
 
 
 
