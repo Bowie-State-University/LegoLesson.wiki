@@ -1,4 +1,5 @@
-
+## Lego Basic Grab and Life building instructions
+* [Grab Instructions](https://www.rebrickable.com/mocs/MOC-9360/DLuders/ev3-grab-and-lift-grabber-by-roboteck/#bi) 
 
 
 ## Lego Online Tutorial
